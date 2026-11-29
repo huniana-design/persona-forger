@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0",
+  "persona_id": "replace-with-persona-id",
+  "scene_id": "initial-scene",
+  "as_of": "2026-01-01T00:00:00+08:00",
+  "relationship_target": null,
+  "active_goal": null,
+  "loop_phase": "unknown",
+  "selected_policy": null,
+  "state": {
+    "threat_cues": {
+      "level": null,
+      "confidence": "unknown",
+      "evidence_ids": []
+    },
+    "social_evaluation": {
+      "level": null,
+      "confidence": "unknown",
+      "evidence_ids": []
+    },
+    "attachment_cues": {
+      "level": null,
+      "confidence": "unknown",
+      "evidence_ids": []
+    },
+    "cognitive_load": {
+      "level": null,
+      "confidence": "unknown",
+      "evidence_ids": []
+    },
+    "energy_constraint": {
+      "level": null,
+      "confidence": "unknown",
+      "evidence_ids": []
+    },
+    "reward_cues": {
+      "level": null,
+      "confidence": "unknown",
+      "evidence_ids": []
+    }
+  },
+  "relationship_state": {
+    "stage": "unknown",
+    "as_of": null,
+    "evidence_ids": []
+  },
+  "prediction_log": [],
+  "revision_queue": [],
+  "annotation_notice": "Text annotations for case retrieval and audit only; not physiological, neural, emotional-intensity, or clinical measurements."
+}
