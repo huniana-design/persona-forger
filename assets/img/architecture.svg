@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="780" viewBox="0 0 1200 780" font-family="Segoe UI, Microsoft YaHei, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/>
+      <stop offset="1" stop-color="#101a33"/>
+    </linearGradient>
+    <linearGradient id="slow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#12324f"/>
+      <stop offset="1" stop-color="#1b2b4a"/>
+    </linearGradient>
+    <linearGradient id="fast" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2a2350"/>
+      <stop offset="1" stop-color="#173c44"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#7cc7ff"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="780" rx="18" fill="url(#bg)"/>
+
+  <text x="600" y="58" text-anchor="middle" fill="#eaf2ff" font-size="30" font-weight="700">双层人格引擎 · Two-Timescale Persona Engine</text>
+  <text x="600" y="90" text-anchor="middle" fill="#8ea3c8" font-size="16">慢变先验决定「他是谁」 · 快状态决定「他此刻如何」 · 神经科学仅提供功能约束，不做脑区定位</text>
+
+  <!-- 左：慢变先验 -->
+  <rect x="50" y="125" width="520" height="400" rx="16" fill="url(#slow)" stroke="#3d6ea8" stroke-width="1.5"/>
+  <text x="310" y="165" text-anchor="middle" fill="#9fd0ff" font-size="22" font-weight="700">慢变认知先验 Slow Priors</text>
+  <text x="310" y="192" text-anchor="middle" fill="#6f93c4" font-size="14">只有新增独立材料达到证据门槛才更新</text>
+
+  <g font-size="16" fill="#dce9ff">
+    <rect x="80" y="215" width="220" height="52" rx="10" fill="#0e2338" stroke="#3d6ea8"/>
+    <text x="190" y="247" text-anchor="middle">身份叙事与自我解释</text>
+    <rect x="320" y="215" width="220" height="52" rx="10" fill="#0e2338" stroke="#3d6ea8"/>
+    <text x="430" y="247" text-anchor="middle">价值底线 · 硬约束</text>
+    <rect x="80" y="285" width="220" height="52" rx="10" fill="#0e2338" stroke="#3d6ea8"/>
+    <text x="190" y="317" text-anchor="middle">心智模型与因果观</text>
+    <rect x="320" y="285" width="220" height="52" rx="10" fill="#0e2338" stroke="#3d6ea8"/>
+    <text x="430" y="317" text-anchor="middle">招式 · 决策启发式</text>
+    <rect x="80" y="355" width="220" height="52" rx="10" fill="#0e2338" stroke="#3d6ea8"/>
+    <text x="190" y="387" text-anchor="middle">关系图式与依恋史</text>
+    <rect x="320" y="355" width="220" height="52" rx="10" fill="#0e2338" stroke="#3d6ea8"/>
+    <text x="430" y="387" text-anchor="middle">表达与沉默模式</text>
+  </g>
+  <text x="310" y="455" text-anchor="middle" fill="#7ea6d8" font-size="14">案例记忆：支持例 + 反例成对检索</text>
+  <text x="310" y="482" text-anchor="middle" fill="#7ea6d8" font-size="14">显著性与证据可靠性双门控</text>
+
+  <!-- 右：快状态 -->
+  <rect x="630" y="125" width="520" height="400" rx="16" fill="url(#fast)" stroke="#6b5bb8" stroke-width="1.5"/>
+  <text x="890" y="165" text-anchor="middle" fill="#cdb6ff" font-size="22" font-weight="700">情境状态机 Fast State</text>
+  <text x="890" y="192" text-anchor="middle" fill="#9b8fd0" font-size="14">仅文本注释，默认 null，换场景即重置未知</text>
+
+  <g font-size="16" fill="#e7deff">
+    <rect x="660" y="215" width="220" height="52" rx="10" fill="#1d1a3d" stroke="#6b5bb8"/>
+    <text x="770" y="247" text-anchor="middle">威胁与不确定感</text>
+    <rect x="900" y="215" width="220" height="52" rx="10" fill="#1d1a3d" stroke="#6b5bb8"/>
+    <text x="1010" y="247" text-anchor="middle">社会评价压力</text>
+    <rect x="660" y="285" width="220" height="52" rx="10" fill="#1d1a3d" stroke="#6b5bb8"/>
+    <text x="770" y="317" text-anchor="middle">依恋激活</text>
+    <rect x="900" y="285" width="220" height="52" rx="10" fill="#1d1a3d" stroke="#6b5bb8"/>
+    <text x="1010" y="317" text-anchor="middle">认知负荷</text>
+    <rect x="660" y="355" width="220" height="52" rx="10" fill="#1d1a3d" stroke="#6b5bb8"/>
+    <text x="770" y="387" text-anchor="middle">精力与资源感</text>
+    <rect x="900" y="355" width="220" height="52" rx="10" fill="#1d1a3d" stroke="#6b5bb8"/>
+    <text x="1010" y="387" text-anchor="middle">奖励线索</text>
+  </g>
+  <text x="890" y="455" text-anchor="middle" fill="#a99bdd" font-size="14">状态不得逐轮无证据自动升高</text>
+  <text x="890" y="482" text-anchor="middle" fill="#a99bdd" font-size="14">关系状态保留时间戳与覆盖期</text>
+
+  <!-- 中间双向箭头 -->
+  <path d="M575 300 L625 300" stroke="#7cc7ff" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <path d="M625 340 L575 340" stroke="#b48cff" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <text x="600" y="285" text-anchor="middle" fill="#7cc7ff" font-size="13">约束</text>
+  <text x="600" y="365" text-anchor="middle" fill="#b48cff" font-size="13">调制</text>
+
+  <!-- 底部运行环 -->
+  <text x="600" y="580" text-anchor="middle" fill="#eaf2ff" font-size="20" font-weight="700">人格运行环 Persona Runtime Loop</text>
+  <g font-size="14" fill="#cfe0ff">
+    <rect x="50"  y="605" width="120" height="42" rx="21" fill="#132b46" stroke="#3d6ea8"/><text x="110" y="631" text-anchor="middle">安全与授权</text>
+    <rect x="182" y="605" width="120" height="42" rx="21" fill="#132b46" stroke="#3d6ea8"/><text x="242" y="631" text-anchor="middle">暂定情境</text>
+    <rect x="314" y="605" width="120" height="42" rx="21" fill="#132b46" stroke="#3d6ea8"/><text x="374" y="631" text-anchor="middle">案例检索</text>
+    <rect x="446" y="605" width="120" height="42" rx="21" fill="#132b46" stroke="#3d6ea8"/><text x="506" y="631" text-anchor="middle">状态复评</text>
+    <rect x="578" y="605" width="120" height="42" rx="21" fill="#132b46" stroke="#3d6ea8"/><text x="638" y="631" text-anchor="middle">双门控</text>
+    <rect x="710" y="605" width="120" height="42" rx="21" fill="#132b46" stroke="#3d6ea8"/><text x="770" y="631" text-anchor="middle">硬约束</text>
+    <rect x="842" y="605" width="140" height="42" rx="21" fill="#132b46" stroke="#3d6ea8"/><text x="912" y="631" text-anchor="middle">候选与反事实</text>
+    <rect x="994" y="605" width="120" height="42" rx="21" fill="#132b46" stroke="#3d6ea8"/><text x="1054" y="631" text-anchor="middle">仲裁</text>
+
+    <rect x="182" y="665" width="120" height="42" rx="21" fill="#132b46" stroke="#3d6ea8"/><text x="242" y="691" text-anchor="middle">表达</text>
+    <rect x="314" y="665" width="140" height="42" rx="21" fill="#132b46" stroke="#3d6ea8"/><text x="384" y="691" text-anchor="middle">输出前复查</text>
+    <rect x="466" y="665" width="160" height="42" rx="21" fill="#132b46" stroke="#3d6ea8"/><text x="546" y="691" text-anchor="middle">事前预测登记</text>
+    <rect x="638" y="665" width="160" height="42" rx="21" fill="#132b46" stroke="#3d6ea8"/><text x="718" y="691" text-anchor="middle">真实外部反馈</text>
+    <rect x="810" y="665" width="200" height="42" rx="21" fill="#1d1a3d" stroke="#6b5bb8"/><text x="910" y="691" text-anchor="middle">快通道 / 慢通道更新</text>
+  </g>
+  <text x="600" y="752" text-anchor="middle" fill="#8ea3c8" font-size="13">反事实只用于比较，永不写入事实库 · 预测先登记后观察 · 价值红线不参与竞价</text>
+</svg>
