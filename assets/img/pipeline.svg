@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500" font-family="Segoe UI, Microsoft YaHei, sans-serif">
+  <defs>
+    <linearGradient id="pbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/>
+      <stop offset="1" stop-color="#101a33"/>
+    </linearGradient>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#7cc7ff"/>
+    </marker>
+    <marker id="ar2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#b48cff"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="500" rx="18" fill="url(#pbg)"/>
+  <text x="600" y="52" text-anchor="middle" fill="#eaf2ff" font-size="26" font-weight="700">从材料到人格 · Distillation Pipeline</text>
+  <text x="600" y="80" text-anchor="middle" fill="#8ea3c8" font-size="14">六路采集 → 证据分档 → 蒸馏提炼 → 盲评上线 → 预测登记与反馈更新</text>
+
+  <!-- 主流水线 -->
+  <g font-size="15" fill="#dce9ff">
+    <rect x="20" y="120" width="140" height="70" rx="12" fill="#132b46" stroke="#3d6ea8"/>
+    <text x="90" y="150" text-anchor="middle">六路采集</text><text x="90" y="172" text-anchor="middle" font-size="12" fill="#7ea6d8">原作/访谈/聊天</text>
+    <rect x="193" y="120" width="140" height="70" rx="12" fill="#132b46" stroke="#3d6ea8"/>
+    <text x="263" y="150" text-anchor="middle">来源分级</text><text x="263" y="172" text-anchor="middle" font-size="12" fill="#7ea6d8">授权与边界</text>
+    <rect x="366" y="120" width="140" height="70" rx="12" fill="#132b46" stroke="#3d6ea8"/>
+    <text x="436" y="150" text-anchor="middle">证据分档</text><text x="436" y="172" text-anchor="middle" font-size="12" fill="#7ea6d8">S / A / 案例三级</text>
+    <rect x="539" y="120" width="140" height="70" rx="12" fill="#132b46" stroke="#3d6ea8"/>
+    <text x="609" y="150" text-anchor="middle">蒸馏提炼</text><text x="609" y="172" text-anchor="middle" font-size="12" fill="#7ea6d8">观点/决策/招式</text>
+    <rect x="712" y="120" width="140" height="70" rx="12" fill="#132b46" stroke="#3d6ea8"/>
+    <text x="782" y="150" text-anchor="middle">产物打包</text><text x="782" y="172" text-anchor="middle" font-size="12" fill="#7ea6d8">Skill+案例+封存件</text>
+    <rect x="885" y="120" width="140" height="70" rx="12" fill="#132b46" stroke="#3d6ea8"/>
+    <text x="955" y="150" text-anchor="middle">独立盲评</text><text x="955" y="172" text-anchor="middle" font-size="12" fill="#7ea6d8">七维 100 分</text>
+    <rect x="1058" y="120" width="140" height="70" rx="12" fill="#123c33" stroke="#2f8f6f"/>
+    <text x="1128" y="150" text-anchor="middle">上线运行</text><text x="1128" y="172" text-anchor="middle" font-size="12" fill="#7fd6b6">事前预测登记</text>
+  </g>
+  <g stroke="#7cc7ff" stroke-width="2" fill="none">
+    <path d="M160 155 L189 155" marker-end="url(#ar)"/>
+    <path d="M333 155 L362 155" marker-end="url(#ar)"/>
+    <path d="M506 155 L535 155" marker-end="url(#ar)"/>
+    <path d="M679 155 L708 155" marker-end="url(#ar)"/>
+    <path d="M852 155 L881 155" marker-end="url(#ar)"/>
+    <path d="M1025 155 L1054 155" marker-end="url(#ar)"/>
+  </g>
+
+  <!-- 概率补全支路 -->
+  <rect x="366" y="300" width="140" height="70" rx="12" fill="#1d1a3d" stroke="#6b5bb8"/>
+  <text x="436" y="330" text-anchor="middle" font-size="15" fill="#e7deff">概率补全菜单</text>
+  <text x="436" y="352" text-anchor="middle" font-size="12" fill="#a99bdd">锚点与推测分列</text>
+  <path d="M436 190 L436 296" stroke="#b48cff" stroke-width="2" fill="none" marker-end="url(#ar2)"/>
+  <text x="446" y="250" fill="#a99bdd" font-size="12">材料极少</text>
+  <path d="M506 320 L580 320 L580 195" stroke="#b48cff" stroke-width="2" fill="none" marker-end="url(#ar2)"/>
+  <text x="520" y="288" fill="#a99bdd" font-size="12">标置信度后回提炼</text>
+
+  <!-- 反馈回路 -->
+  <rect x="1058" y="300" width="140" height="70" rx="12" fill="#1d1a3d" stroke="#6b5bb8"/>
+  <text x="1128" y="330" text-anchor="middle" font-size="15" fill="#e7deff">真实外部反馈</text>
+  <text x="1128" y="352" text-anchor="middle" font-size="12" fill="#a99bdd">校准与漂移诊断</text>
+  <path d="M1128 190 L1128 296" stroke="#b48cff" stroke-width="2" fill="none" marker-end="url(#ar2)"/>
+
+  <rect x="885" y="300" width="140" height="70" rx="12" fill="#132b46" stroke="#3d6ea8"/>
+  <text x="955" y="330" text-anchor="middle" font-size="15" fill="#dce9ff">快通道</text>
+  <text x="955" y="352" text-anchor="middle" font-size="12" fill="#7ea6d8">修情境规则</text>
+  <path d="M1058 335 L1029 335" stroke="#b48cff" stroke-width="2" fill="none" marker-end="url(#ar2)"/>
+
+  <rect x="712" y="300" width="140" height="70" rx="12" fill="#132b46" stroke="#3d6ea8"/>
+  <text x="782" y="330" text-anchor="middle" font-size="15" fill="#dce9ff">慢通道</text>
+  <text x="782" y="352" text-anchor="middle" font-size="12" fill="#7ea6d8">证据门槛复核</text>
+  <path d="M885 335 L856 335" stroke="#b48cff" stroke-width="2" fill="none" marker-end="url(#ar2)"/>
+  <path d="M712 335 L609 335 L609 194" stroke="#b48cff" stroke-width="2" fill="none" marker-end="url(#ar2)"/>
+  <text x="782" y="395" text-anchor="middle" fill="#a99bdd" font-size="12">达到门槛才更新核心先验</text>
+
+  <text x="600" y="452" text-anchor="middle" fill="#8ea3c8" font-size="13">单次预测失误先复核，不自动重写人格 · 概率补全产物全程标注，锚点与推测永不混排</text>
+</svg>
